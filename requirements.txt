@@ -1,0 +1,7 @@
+mcp
+akshare
+pandas
+requests
+fastapi
+uvicorn
+sse-starlette
